@@ -43,7 +43,6 @@ const DishItem = ({
     <li className="mb-3 p-3 dish-item-container d-flex">
       <div>
         className={`veg-border ${dishType === 1 ? 'non-veg-border' : ''} me-3`}
-      
         <div className={`veg-round ${dishType === 1 ? 'non-veg-round' : ''}`} />
       </div>
       <div className="dish-details-container">
